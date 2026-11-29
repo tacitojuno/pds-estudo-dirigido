@@ -8,7 +8,7 @@ O material está organizado em partes, cada uma cobrindo um conjunto de tópicos
 |-------|-------------|--------|
 | **Parte 1** | Aquisição, Processamento e Representação de sinais | ✅ Concluída |
 | **Parte 2** | Fourier, Laplace, Transformada-Z e Análise de Sistemas| ✅ Concluída |
-| **Parte 3** | *(em desenvolvimento)* | 🔒 Em breve |
+| **Parte 3** | Filtros Digitais: Análise, Projeto e Aplicações | ✅ Concluída |
 
 ## O que você encontra aqui
 
