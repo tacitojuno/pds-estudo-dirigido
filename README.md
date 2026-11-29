@@ -30,6 +30,18 @@ A **Parte 2** abrange os pilares fundamentais do PDS, incluindo:
 - Análise de Sistemas
 - **Mini-projeto** integrando os conceitos estudados
 
+A **Parte 3** abrange os pilares fundamentais do PDS, incluindo:
+
+- Fundamentos e conceitos de **filtragem digital** em sistemas LTI
+- Análise de **resposta em frequência** (magnitude em decibéis e resposta de fase)
+- Arquiteturas, vantagens e limitações de **filtros FIR e IIR**
+- Relação geométrica de **polos e zeros no plano-$z$** com a resposta espectral
+- Critérios de **estabilidade** para filtros recursivos (IIR)
+- Análise de distorção de fase, atraso de fase e **atraso de grupo**
+- Métodos clássicos de **projeto de filtros FIR** (janelas) e **filtros IIR** (aproximações analógicas)
+- Comparação de métodos de projeto e **aplicação de filtros em sinais reais**
+- **Mini-projeto** integrando os conceitos no processamento e condicionamento de sinais biomédicos (ECG)
+
 
 ## Navegação
 
