@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
 
-# Permissões necessárias para o método do GitHub Pages
+#Permissões necessárias para o método do GitHub Pages
 permissions:
   contents: read
   pages: write
@@ -20,7 +20,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    
+
     steps:
       - name: Checkout do código
         uses: actions/checkout@v4
@@ -28,7 +28,7 @@ jobs:
       - name: Configurar Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Instalar MyST
         run: npm install -g mystmd
