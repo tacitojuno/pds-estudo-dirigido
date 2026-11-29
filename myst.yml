@@ -48,6 +48,25 @@ project:
         - file: parte_2/18_relacao_laplace_transformada_z/relatorio_relacao_laplace_transformada_z.md
         - file: parte_2/mini_projeto/relatorio_mini_projeto.md
 
+    - file: parte_3/index.md
+      children:
+        - file: parte_3/relatorio_parte_3.md
+        - file: parte_3/01_conceito_filtragem/relatorio_conceito_filtragem.md
+        - file: parte_3/02_resposta_frequencia/relatorio_resposta_frequencia.md
+        - file: parte_3/03_magnitude_decibeis/relatorio_magnitude_decibeis.md
+        - file: parte_3/04_filtros_fir/relatorio_filtros_fir.md
+        - file: parte_3/05_filtros_iir/relatorio_filtros_iir.md
+        - file: parte_3/06_comparacao_fir_iir/relatorio_comparacao_fir_iir.md
+        - file: parte_3/07_polos_zeros_resposta_frequencia/relatorio_polos_zeros_resposta_frequencia.md
+        - file: parte_3/08_estabilidade_filtros_iir/relatorio_estabilidade_filtros_iir.md
+        - file: parte_3/09_fase_atraso/relatorio_fase_atraso.md
+        - file: parte_3/10_atraso_grupo/relatorio_atraso_grupo.md
+        - file: parte_3/11_projeto_filtros_fir/relatorio_projeto_filtros_fir.md
+        - file: parte_3/12_projeto_filtros_iir/relatorio_projeto_filtros_iir.md
+        - file: parte_3/13_comparacao_metodos_projeto/relatorio_comparacao_metodos_projeto.md
+        - file: parte_3/14_aplicacao_filtros_sinais/relatorio_aplicacao_filtros_sinais.md
+        - file: parte_3/mini_projeto/relatorio_mini_projeto.md
+
   settings:
     myst_to_tex:
       code_style: listings
